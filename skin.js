@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.15/21089
 // Filename: feather_orb.ggsk
-// Generated 2026-12-23T15:17:27
+// Generated 2026-12-23T15:32:40
 
 function pano2vrSkin(player,base) {
 	player.addVariable('vis_sounds_splashscreen', 2, false, { ignoreInState: 1  });
