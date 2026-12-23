@@ -8,17 +8,17 @@
       <level height="372" predecode="1" preload="1" width="372"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+    <view fovmode="2" pannorth="134.616">
+      <start fov="100" pan="15.9691" projection="4" tilt="0.848551"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:34" description="" heading="0" info="" latitude="" longitude="" nodeid="node2" source="" tags="insta_studio_output" title="民宿外觀"/>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:34" description="地址：973036 花蓮縣吉安鄉東昌村東里二街31號&#xa;聯絡電話：0975 068 785（另有訂房專線記錄為 0937-467-588）&#xa;官方網站：https://lionking.bnbhl.net/&#xa;進退房時間：進房為當日下午 15:00 以後，退房為隔日上午 11:00 以前（逾時退房每小時酌收 NT$500）" heading="134.616" info="" latitude="23.96405945" longitude="121.59171358" nodeid="node2" source="" tags="insta_studio_output" title="民宿外觀"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-342.1" skinid="ht_node" target="" tilt="1.01" title="入口與停車位" url="{node1}"/>
+      <hotspot description="" distance="5.61939" id="Point01" pan="21.0791" skinid="ht_node" target="$fwd" tilt="0.21" title="入口與停車位" url="{node1}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -34,17 +34,17 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="-40.9699" projection="4" tilt="1.62421"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:34" description="" heading="0" info="" latitude="" longitude="" nodeid="node1" source="" tags="insta_studio_output" title="入口與停車位"/>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:34" description="" heading="0" info="" latitude="23.96402758" longitude="121.59175650" nodeid="node1" source="" tags="insta_studio_output" title="入口與停車位"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-247.73" skinid="ht_node" target="" tilt="0.52" title="民宿外觀" url="{node2}"/>
-      <hotspot description="" id="Point02" pan="-42.76" skinid="ht_node" target="" tilt="0.72" title="客廳｜KTV" url="{node3}"/>
+      <hotspot description="" distance="5.61939" id="Point01" pan="50.9031" skinid="ht_node" target="$fwd" tilt="0" title="民宿外觀" url="{node2}"/>
+      <hotspot description="" distance="5.72916" id="Point02" pan="-39.9655" skinid="ht_node" target="$fwd" tilt="2.31" title="客廳｜KTV" url="{node3}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -59,22 +59,22 @@
       <level height="372" predecode="1" preload="1" width="372"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+    <view fovmode="2" pannorth="168.206">
+      <start fov="100" pan="34.9194" projection="4" tilt="-2.34554"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:41" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node3" source="" tags="insta_studio_output" title="客廳｜KTV"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:41" description="館內與親子設施&#xa;&#xa;硬體設備：附設電梯、免費 Wi-Fi、專屬停車位、露台、輝葉超夢椅（按摩椅）&#xa;娛樂與包棟設備：兒童遊戲區、兒童電動車、夾娃娃機、KTV 歡唱設備、電動麻將、火鍋與烤肉設備、自行車出借" heading="168.206" info="" latitude="23.96402513" longitude="121.59181282" nodeid="node3" source="" tags="insta_studio_output" title="客廳｜KTV"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-158.77" skinid="ht_node" target="" tilt="-1.77" title="入口與停車位" url="{node1}"/>
-      <hotspot description="" id="Point02" pan="-335.78" skinid="ht_node" target="" tilt="-0.16" title="廚房｜麻將桌" url="{node4}"/>
-      <hotspot description="" id="Point03" pan="-0.32" skinid="ht_node" target="" tilt="0.01" title="客廳｜電梯口" url="{node6}"/>
+      <hotspot description="" id="Point02" pan="-335.78" skinid="ht_node" target="$fwd" tilt="-0.16" title="廚房｜麻將桌" url="{node4}"/>
+      <hotspot description="" id="Point03" pan="-0.32" skinid="ht_node" target="$fwd" tilt="0.01" title="客廳｜電梯口" url="{node6}"/>
       <hotspot description="&lt;&lt; 這裡可以寫關於此設施的說明 >>" id="Point04" pan="-231.85" skinid="ht_info" target="" tilt="-34.83" title="歡唱KTV" url=""/>
       <hotspot description="&lt;&lt; 這裡可以寫關於此設施的說明 >>" id="Point05" pan="-0.46" skinid="ht_info" target="" tilt="-12.98" title="電動按摩椅" url=""/>
       <hotspot description="&lt;&lt; 這裡可以寫關於此設施的說明 >>" id="Point06" pan="-312.45" skinid="ht_info" target="" tilt="-24.28" title="兒童電動車車" url=""/>
+      <hotspot description="" distance="5.72916" id="Point01" pan="255.48" skinid="ht_node" target="$fwd" tilt="0" title="入口與停車位" url="{node1}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -90,18 +90,18 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="163.687" projection="4" tilt="0.0593804"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:43" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node4" source="" tags="insta_studio_output" title="廚房｜麻將桌"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:43" description="" heading="0" info="" latitude="" longitude="" nodeid="node4" source="" tags="insta_studio_output" title="廚房｜麻將桌"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-19.45" skinid="ht_node" target="" tilt="0" title="客廳｜KTV" url="{node3}"/>
-      <hotspot description="" id="Point02" pan="-183.7" skinid="ht_node" target="" tilt="-0.71" title="戶外烤肉區" url="{node5}"/>
-      <hotspot description="" id="Point03" pan="-355.21" skinid="ht_node" target="" tilt="-4.37" title="客廳｜電梯口" url="{node6}"/>
+      <hotspot description="" id="Point01" pan="-19.45" skinid="ht_node" target="$fwd" tilt="0" title="客廳｜KTV" url="{node3}"/>
+      <hotspot description="" id="Point02" pan="-183.7" skinid="ht_node" target="$fwd" tilt="-0.71" title="戶外烤肉區" url="{node5}"/>
+      <hotspot description="" id="Point03" pan="-355.21" skinid="ht_node" target="$fwd" tilt="-4.37" title="客廳｜電梯口" url="{node6}"/>
       <hotspot description="&lt;&lt; 這裡可以寫關於此設施的說明 >>" id="Point04" pan="-273.79" skinid="ht_info" target="" tilt="-30.28" title="電動麻將桌" url=""/>
       <hotspot description="&lt;&lt; 這裡可以寫關於此設施的說明與使用限制 >>" id="Point05" pan="-229.7" skinid="ht_url" target="_blank" tilt="-9.5" title="廚房設施" url=""/>
     </hotspots>
@@ -119,16 +119,16 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="85.0016" projection="4" tilt="-0.984401"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:51" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node5" source="" tags="insta_studio_output" title="戶外烤肉區"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:51" description="" heading="0" info="" latitude="" longitude="" nodeid="node5" source="" tags="insta_studio_output" title="戶外烤肉區"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-319.54" skinid="ht_node" target="" tilt="-0.55" title="廚房｜麻將桌" url="{node4}"/>
+      <hotspot description="" id="Point01" pan="-319.54" skinid="ht_node" target="$fwd" tilt="-0.55" title="廚房｜麻將桌" url="{node4}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -144,18 +144,18 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="-22.5658" projection="4" tilt="-2.34135"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:53" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node6" source="" tags="insta_studio_output" title="客廳｜電梯口"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午2:53" description="" heading="0" info="" latitude="" longitude="" nodeid="node6" source="" tags="insta_studio_output" title="客廳｜電梯口"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-336.8" skinid="ht_node" target="" tilt="-0.98" title="客廳｜KTV" url="{node3}"/>
-      <hotspot description="" id="Point02" pan="-98.38" skinid="ht_node" target="" tilt="-0.06" title="廚房｜麻將桌" url="{node4}"/>
-      <hotspot description="" id="Point03" pan="-22.76" skinid="ht_node" target="" tilt="1.42" title="2F 電梯口" url="{node7}"/>
+      <hotspot description="" id="Point01" pan="-336.8" skinid="ht_node" target="$fwd" tilt="-0.98" title="客廳｜KTV" url="{node3}"/>
+      <hotspot description="" id="Point02" pan="-98.38" skinid="ht_node" target="$fwd" tilt="-0.06" title="廚房｜麻將桌" url="{node4}"/>
+      <hotspot description="" id="Point03" pan="-22.76" skinid="ht_node" target="$fwd" tilt="1.42" title="2F 電梯口" url="{node7}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -171,17 +171,17 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="130.067" projection="4" tilt="-3.38925"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:08" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node7" source="" tags="insta_studio_output" title="2F 電梯口"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:08" description="" heading="0" info="" latitude="" longitude="" nodeid="node7" source="" tags="insta_studio_output" title="2F 電梯口"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-254.2" skinid="ht_node" target="" tilt="-1.06" title="客廳｜電梯口" url="{node6}"/>
-      <hotspot description="" id="Point02" pan="-222.57" skinid="ht_node" target="" tilt="0.3" title="201 鋼鐵人 Ａ" url="{node13}"/>
+      <hotspot description="" id="Point01" pan="-254.2" skinid="ht_node" target="$fwd" tilt="-1.06" title="客廳｜電梯口" url="{node6}"/>
+      <hotspot description="" id="Point02" pan="-222.57" skinid="ht_node" target="$fwd" tilt="0.3" title="201 鋼鐵人 Ａ" url="{node13}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -197,17 +197,17 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="95.7519" projection="4" tilt="-1.45173"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:09" description="&lt;div class=&quot;ggmarkdown&quot;>&lt;p>**房內設施 (ROOM FACILITIES) **&#xa;冷氣機 液晶電視 吹風機 毛巾浴巾&#xa;盥洗用品 WIFI上網 獨立衛浴 免費飲品 專屬陽台&lt;/p>&#xa;&lt;p>補充說明&#xa;※一樓有熱水瓶消毒鍋、奶瓶清潔劑、奶瓶刷、兒童餐椅可提供使用&#xa;※ 澡盆／兒童安全腳凳&lt;/p>&#xa;&lt;div>" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node13" source="" tags="insta_studio_output" title="201 鋼鐵人 Ａ"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:09" description="&lt;div class=&quot;ggmarkdown&quot;>&lt;p>**房內設施 (ROOM FACILITIES) ** 冷氣機 液晶電視 吹風機 毛巾浴巾 盥洗用品 WIFI上網 獨立衛浴 免費飲品 專屬陽台&lt;/p>&#xa;&lt;p>補充說明 ※一樓有熱水瓶消毒鍋、奶瓶清潔劑、奶瓶刷、兒童餐椅可提供使用 ※ 澡盆／兒童安全腳凳&lt;/p>&#xa;&lt;div>" heading="0" info="" latitude="" longitude="" nodeid="node13" source="" tags="insta_studio_output" title="201 鋼鐵人 Ａ"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-76.12" skinid="ht_node" target="" tilt="0.48" title="2F 電梯口" url="{node7}"/>
-      <hotspot description="" id="Point02" pan="-281.66" skinid="ht_node" target="" tilt="1.75" title="201 鋼鐵人 Ｂ" url="{node12}"/>
+      <hotspot description="" id="Point01" pan="-76.12" skinid="ht_node" target="$fwd" tilt="0.48" title="2F 電梯口" url="{node7}"/>
+      <hotspot description="" id="Point02" pan="-281.66" skinid="ht_node" target="$fwd" tilt="1.75" title="201 鋼鐵人 Ｂ" url="{node12}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -223,16 +223,16 @@
       <preview color="0x808080" strip="1"/>
     </input>
     <view fovmode="2" pannorth="0">
-      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <start fov="100" pan="126.376" projection="4" tilt="-0.484788"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:09" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node12" source="" tags="insta_studio_output" title="201 鋼鐵人 Ｂ"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:09" description="" heading="0" info="" latitude="" longitude="" nodeid="node12" source="" tags="insta_studio_output" title="201 鋼鐵人 Ｂ"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" id="Point01" pan="-214.09" skinid="ht_node" target="" tilt="-4.3" title="201 鋼鐵人 Ａ" url="{node13}"/>
+      <hotspot description="" id="Point01" pan="-214.09" skinid="ht_node" target="$fwd" tilt="-4.3" title="201 鋼鐵人 Ａ" url="{node13}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -253,7 +253,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:08" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node11" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_150831_00_052.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:08" description="" heading="0" info="" latitude="" longitude="" nodeid="node11" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_150831_00_052.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -277,7 +277,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:09" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node14" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_150948_00_055.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:09" description="" heading="0" info="" latitude="" longitude="" nodeid="node14" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_150948_00_055.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -301,7 +301,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:10" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node15" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151004_00_056.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:10" description="" heading="0" info="" latitude="" longitude="" nodeid="node15" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151004_00_056.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -325,7 +325,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node8" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151136_00_060.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="" longitude="" nodeid="node8" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151136_00_060.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -349,7 +349,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node9" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151126_00_059.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="" longitude="" nodeid="node9" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151126_00_059.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -373,7 +373,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node10" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151113_00_058.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="" longitude="" nodeid="node10" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151113_00_058.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -397,7 +397,7 @@
       <min fovpixel="2" pan="0" tilt="-90"/>
       <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="23.964083" longitude="121.591722" nodeid="node16" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151102_00_057.ins"/>
+    <userdata altitude="19.20" author="" comment="" copyright="" customnodeid="" datetime="2026/12/21 下午3:11" description="" heading="0" info="" latitude="" longitude="" nodeid="node16" source="" tags="insta_studio_output" title="DCIM\Camera01\IMG_20261221_151102_00_057.ins"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
@@ -408,7 +408,7 @@
     <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
   </panorama>
   <masternode>
-    <userdata author="" comment="" copyright="" description="" tags="" title="獅子王的家民宿"/>
+    <userdata author="" comment="" copyright="" description="位於花蓮縣吉安鄉的獅子王的家親子民宿是一間主打親子主題房型與包棟設施的合法民宿（花蓮縣民宿2554號），開車約五分鐘可達花蓮市區。" tags="" title="獅子王的家民宿"/>
     <animationsequences>
       <sequence title="Animation01"/>
     </animationsequences>
